@@ -1,0 +1,11 @@
+# Пользовательские данные — не должны попадать в публичный репозиторий.
+# На Streamlit Cloud они всё равно эфемерны (см. README), но локально
+# это ваши личные финансовые данные, им точно не место в Git.
+data/
+accounts.db
+finance.db
+app_errors.log
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml

@@ -1,0 +1,5 @@
+# Дополнительные зависимости ТОЛЬКО для локального запуска как настольного
+# приложения (desktop.py / Запуск.bat / start.sh). Не устанавливаются на
+# Streamlit Community Cloud — там достаточно requirements.txt.
+-r requirements.txt
+pywebview>=5.1
