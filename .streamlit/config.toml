@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#2E7D32"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F3F4"
+textColor = "#1A1A1A"
+font = "sans serif"
+ 
+[server]
+headless = true
+ 
+[client]
+# Подробности ошибок (трейсбеки) не показываются пользователям в браузере —
+# ни при локальном доступе, ни тем более через сеть. Полный текст ошибки
+# сохраняется в локальный файл app_errors.log рядом с приложением, который
+# можно открыть только с этого компьютера.
+showErrorDetails = "none"
+ 
